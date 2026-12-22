@@ -5,69 +5,93 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>Document</title>
 	<style>
-		body {font-family: system-ui;}
+		body {
+			font-family: system-ui;
+			margin: 1rem;
+		}
 
-		/* mobile first */
-		/* @media(min-width:640px){
-			.row {display: flex;gap: 1rem;}
-			.row>*{flex:1;}
-		} */
-
-			.row {display: flex;gap: 1rem;}
-			.row>*{flex:1;}
-
-			@media (max-width: 640px) {
-				.row{flex-direction: column;}
-			}
-		.row{
+		.container {
 			max-width: 1200px;
 			margin: auto;
 		}
 
-		@media (min-width:666px){
-			body{background: rgb(255, 53, 3);}
+		h1 {
+			text-align: center;
 		}
 
-		@media (max-width:500px){
-			div {color:rgb(255, 53, 3)}
+		/* Grille qui aligne les cartes côte à côte et passe à la ligne sur petit écran */
+		.cat-list {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 1rem;
 		}
-		img{max-width: 100%;}
+
+		/* Chaque carte contient le texte AU-DESSUS de l'image */
+		.cat-card {
+			flex: 1 1 200px;
+			display: flex;
+			flex-direction: column;
+		}
+
+		.cat-card img {
+			width: 100%;
+			height: auto;
+			display: block;
+		}
+
+		@media (min-width: 666px) {
+			body {
+				background: rgb(7, 227, 242);
+			}
+		}
+
+		@media (max-width: 500px) {
+			h3 {
+				color: rgb(255, 53, 3);
+			}
+		}
 	</style>
 </head>
 <body>
-	<div class="row">
-		<div><h1>TOP MIAOUUUUUU</h1></div>
-	
-	<div>
-	<article>
-		<h3>1	The cutest one </h3>
-	</article>
+	<div class="container">
+		<h1>TOP MIAOUUUUUU</h1>
 
-	<article>
-		<h3>2	The stupid one</h3>
-	</article>
+		<div class="cat-list">
+			<div class="cat-card">
+				<article>
+					<h3>1 The cutest one</h3>
+				</article>
+				<img src="List 5-Cats/3.png" alt="1 The cutest one">
+			</div>
 
-	<article>
-		<h3>3	The hysterical one</h3>
-	</article>
+			<div class="cat-card">
+				<article>
+					<h3>2 The stupid one</h3>
+				</article>
+				<img src="List 5-Cats/1.png" alt="2 The stupid one">
+			</div>
 
-	<article>
-		<h3>4	The one who thinks</h3>
+			<div class="cat-card">
+				<article>
+					<h3>3 The hysterical one</h3>
+				</article>
+				<img src="List 5-Cats/4.png" alt="3 The hysterical one">
+			</div>
 
-	</article>
+			<div class="cat-card">
+				<article>
+					<h3>4 The one who thinks</h3>
+				</article>
+				<img src="List 5-Cats/5.png" alt="4 The one who thinks">
+			</div>
 
-	<article>
-		<h3>5	The one who is embittered</h3>
-
-	</article>
-
+			<div class="cat-card">
+				<article>
+					<h3>5 The one who is embittered</h3>
+				</article>
+				<img src="List 5-Cats/2.png" alt="5 The one who is embittered">
+			</div>
+		</div>
 	</div>
-
-</ul>
-	<img src="List 5-Cats/3.png" alt="">
-	<img src="List 5-Cats/1.png" alt="">
-	<img src="List 5-Cats/4.png" alt="">
-	<img src="List 5-Cats/5.png" alt="">
-	<img src="List 5-Cats/2.png" alt="">
 </body>
 </html>
