@@ -9,12 +9,27 @@
 
 	<link rel="stylesheet" href="cooper-font/cooper-font.css">
 	<style>
-		body{font-family: "cooper-font", sans-serif;}
+	body{font-family: "cooper-font", sans-serif;}
+
+	#bg-video {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100vw;
+		height: 100vh;
+		object-fit: cover;
+		z-index: -1;
+		}
+		
 	</style>
+
 	
 </head>
 <body>
-	<h1>My Top 5 favorite Lists :</h1>
+
+<video id="bg-video" src="Bleu.mp4" autoplay loop muted playsinline></video>
+	
+<h1>My Top 5 favorite Lists :</h1>
 
 	<ul>
 		<li><a href="how-to-work-better.html">How to work better</a></li>
@@ -29,4 +44,12 @@
 	</ul>
 	
 </body>
+
+    <link rel="stylesheet" href="nav.css">
+    <nav id="panel">
+        <a href="how-to-work-better.html">prev</a> 
+        <a href="Index.html">home</a>
+        <a href="price-list.html">next</a>
+    </nav>
+
 </html>

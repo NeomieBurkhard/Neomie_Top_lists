@@ -6,12 +6,13 @@
 	<title>Document</title>
 		<link rel="stylesheet" href="style.css">
 
+
 	<style>
 		*{margin: 0;
 		box-sizing: border-box;}
 
 		/* div & section... */
-		body > * {
+		body > section {
 			/* outline: 10px solid fuchsia; */
 		min-height:100vh;
 
@@ -29,27 +30,28 @@
 		padding: 10vh;
 		}
 
+
 /* scroll is fucked, sorry, TO-DO */
 		
 		html{scroll-snap-type: y mandatory;}
-		body > * {scroll-snap-align: start;}
+		body > section {scroll-snap-align: start;}
 
-		body > * {font-size: 8vw}
+		body > section {font-size: 8vw}
 
 		#fixed{font-style: italic;}
-		section:nth-of-type(1){background: yellow;color: darkmagenta;}
-		section:nth-of-type(2){background: orange;color: blue;}
-		section:nth-of-type(3){background: red;color: rgb(1, 255, 1);}
-		section:nth-of-type(4){background: rgb(255, 3, 242);color: rgb(0, 247, 255);}
-		section:nth-of-type(5){background: rgb(25, 0, 255);color: rgb(255, 111, 0);}
+		section:nth-of-type(2){background: yellow;color: darkmagenta;}
+		section:nth-of-type(3){background: orange;color: blue;}
+		section:nth-of-type(4){background: red;color: rgb(1, 255, 1);}
+		section:nth-of-type(5){background: rgb(255, 3, 242);color: rgb(0, 247, 255);}
+		section:nth-of-type(6){background: rgb(25, 0, 255);color: rgb(255, 111, 0);}
 	</style>
 </head>
 <body>
 
-	<div id="fixed">
+	<section id="fixed">
 		<h1>Is it</h1>
 		<h1>enough?</h1>
-	</div>x
+	</section>
 	
 	<section><h1>complicated</h1></section>
 	<section><h1>simple</h1></section>
@@ -69,15 +71,13 @@
 	<li>Is it 	<b>stupid</b> enough?</li>
 </ul> -->
 
-
-
-
-
-
-
-
-
-
-
 </body>
+
+    <link rel="stylesheet" href="nav.css">
+    <nav id="panel">
+        <a href="price-list.html">prev</a> 
+        <a href="Index.html">home</a>
+        <a href="dix-principes.html">next</a>
+    </nav>
+
 </html>
